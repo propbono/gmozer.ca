@@ -628,6 +628,7 @@
 		"title": "Porozmawiajmy <span>o wszystkim</span>!",
 		"cta": "Nie lubisz formularzy? Wyślij mi emaila <a>propbono@gmail.com</a>",
 		"form": {
+			"srTitle": "Formularz kontaktowy",
 			"error": {
 				"title": "Houston, mamy problem...",
 				"message": "Wystąpiły problemy z wysłaniem wiadomości. Spróbuj ponownie później."

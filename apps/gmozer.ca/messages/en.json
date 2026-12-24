@@ -628,6 +628,7 @@
 		"title": "Lets <span>chat</span> about everything!",
 		"cta": "Hate forms? Send me an email instead <a>propbono@gmail.com</a>",
 		"form": {
+			"srTitle": "Contact form",
 			"error": {
 				"title": "Houston we have problem...",
 				"message": "There was some problems with sending your message. Please try again later."

@@ -70,6 +70,9 @@ export default async function ContactPage() {
 						</figure>
 					</section>
 					<section aria-labelledby="contact-form">
+						<h2 id="contact-form" className="sr-only">
+							{t("form.srTitle")}
+						</h2>
 						<ContactForm />
 					</section>
 				</div>
