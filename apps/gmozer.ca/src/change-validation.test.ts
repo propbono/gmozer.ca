@@ -172,19 +172,31 @@ describe("Gemprint project update", () => {
 });
 
 describe("Date-based project ordering", () => {
-	const isoDate = /^\d{4}-\d{2}-\d{2}$/;
+	const isoDateTime = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/;
 
-	it("every project has the same valid ISO date in both locales", () => {
+	it("every project has the same valid ISO datetime in both locales", () => {
 		for (const key of PROJECT_KEYS) {
 			const enProject = en.work.projects[key] as { date?: string };
 			const plProject = pl.work.projects[key] as { date?: string };
 
-			expect(enProject.date, `${key} en date`).toMatch(isoDate);
+			expect(enProject.date, `${key} en date`).toMatch(isoDateTime);
 			expect(plProject.date, `${key} pl date`).toBe(enProject.date);
-			expect(Number.isNaN(Date.parse(`${enProject.date}T00:00:00Z`))).toBe(
-				false,
-			);
+			expect(Number.isNaN(Date.parse(enProject.date ?? ""))).toBe(false);
 		}
+	});
+
+	it("orders same-day projects by time", () => {
+		const sorted = sortProjectsByDateDesc([
+			{ title: "Morning", date: "2026-12-24T08:00:00Z" },
+			{ title: "Evening", date: "2026-12-24T20:00:00Z" },
+			{ title: "Noon", date: "2026-12-24T12:00:00Z" },
+		]);
+
+		expect(sorted.map((project) => project.title)).toEqual([
+			"Evening",
+			"Noon",
+			"Morning",
+		]);
 	});
 
 	it("sorts Gemprint first in both locales", () => {
