@@ -75,6 +75,11 @@ Portfolio projects are defined in locale files under `apps/gmozer.ca/messages/`
 (en.json / pl.json) in the `work.projects` section. Screenshots live in
 `apps/gmozer.ca/public/work/`.
 
+Projects are ordered by their `date` field (`YYYY-MM-DD`, newest first), so
+editing a project's `date` moves it in the showcase. Keep dates identical in
+`en.json` and `pl.json`. Entries with a missing or invalid date fall back to
+their `PROJECT_KEYS` order at the end of the list.
+
 ## License
 
 All rights reserved.

@@ -4,15 +4,19 @@ import { isStringArray } from "@gmozer/utils";
 import { useTranslations } from "next-intl";
 import { useMemo } from "react";
 import { PROJECT_KEYS } from "@/constants/main";
+import { sortProjectsByDateDesc } from "@/lib/projects";
 import { ProjectItem } from "./project-items/project-item";
 
 export function ProjectShowcase() {
 	const t = useTranslations("work");
 
 	const projects: Project[] = useMemo(() => {
-		return PROJECT_KEYS.map((key) => {
+		const entries: Project[] = PROJECT_KEYS.map((key) => {
 			return {
 				title: t(`projects.${key}.title`),
+				date: t.has(`projects.${key}.date`)
+					? t(`projects.${key}.date`)
+					: undefined,
 				category: t(`projects.${key}.category`),
 				description: t(`projects.${key}.description`),
 				liveLink: t.has(`projects.${key}.liveLink`)
@@ -29,6 +33,9 @@ export function ProjectShowcase() {
 					: undefined,
 			};
 		});
+
+		// Order is driven by each project's editable `date` field (newest first).
+		return sortProjectsByDateDesc(entries);
 	}, [t]);
 
 	return (
