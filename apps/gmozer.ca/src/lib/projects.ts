@@ -10,8 +10,17 @@ function parseProjectDate(date?: string): number | null {
 		return null;
 	}
 
-	const timestamp = Date.parse(`${date}T00:00:00Z`);
-	return Number.isNaN(timestamp) ? null : timestamp;
+	const [year, month, day] = date.split("-").map(Number);
+	const parsed = new Date(Date.UTC(year, month - 1, day));
+	if (
+		parsed.getUTCFullYear() !== year ||
+		parsed.getUTCMonth() !== month - 1 ||
+		parsed.getUTCDate() !== day
+	) {
+		return null;
+	}
+
+	return parsed.getTime();
 }
 
 /**

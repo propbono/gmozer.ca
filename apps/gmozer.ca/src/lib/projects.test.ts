@@ -37,6 +37,18 @@ describe("sortProjectsByDateDesc", () => {
 		).toEqual(["Archdrill", "Gemprint"]);
 	});
 
+	it("treats calendar-impossible dates as invalid", () => {
+		const sorted = sortProjectsByDateDesc([
+			{ title: "Rolled over", date: "2026-02-30" },
+			{ title: "Dated", date: "2026-01-01" },
+		]);
+
+		expect(sorted.map((project) => project.title)).toEqual([
+			"Dated",
+			"Rolled over",
+		]);
+	});
+
 	it("places missing or invalid dates last, preserving original order", () => {
 		const sorted = sortProjectsByDateDesc([
 			{ title: "No date" },
