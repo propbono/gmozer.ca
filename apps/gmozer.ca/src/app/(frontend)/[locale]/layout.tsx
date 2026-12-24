@@ -98,7 +98,16 @@ export default async function RootLayout({
 				<link rel="manifest" href="/site.webmanifest" />
 				<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5" />
 				<meta name="msapplication-TileColor" content="#da532c" />
-				<meta name="theme-color" content="#ffffff" />
+				<meta
+					name="theme-color"
+					content="#f5f5f5"
+					media="(prefers-color-scheme: light)"
+				/>
+				<meta
+					name="theme-color"
+					content="#0e1111"
+					media="(prefers-color-scheme: dark)"
+				/>
 			</head>
 			<body
 				className={cn("flex flex-col min-h-screen min-w-72", ubuntu.variable)}

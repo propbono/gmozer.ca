@@ -68,7 +68,7 @@ export function ContactForm() {
 				/>
 				<div className="h-5">
 					{errors.fullname && (
-						<p className="text-sm text-destructive">
+						<p className="text-sm text-destructive-text">
 							{t("fields.fullName.error")}
 						</p>
 					)}
@@ -84,7 +84,7 @@ export function ContactForm() {
 				/>
 				<div className="h-5">
 					{errors.email && (
-						<p className="text-sm text-destructive">
+						<p className="text-sm text-destructive-text">
 							{t("fields.email.error")}
 						</p>
 					)}
@@ -100,7 +100,7 @@ export function ContactForm() {
 				/>
 				<div className="h-5">
 					{errors.message && (
-						<p className="text-sm text-destructive">
+						<p className="text-sm text-destructive-text">
 							{t("fields.message.error")}
 						</p>
 					)}

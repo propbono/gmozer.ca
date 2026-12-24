@@ -10,16 +10,16 @@ export const Footer = () => {
 	const pathname = usePathname();
 
 	return (
-		<footer className="bg-foreground py-8">
+		<footer className="bg-foreground dark:bg-card py-8">
 			<div className="font-medium container flex flex-col items-center justify-between gap-4  md:flex-row">
-				<span className="flex items-center align-middle text-muted gap-2">
+				<span className="flex items-center align-middle text-muted dark:text-muted-foreground gap-2">
 					<RiCopyrightLine />{" "}
 					{t("copyright", { year: new Date().getFullYear() })}
 				</span>
 				<div className="flex items-center gap-8">
 					<Socials
 						containerStyles="flex items-center align-middle gap-8"
-						iconStyles="text-2xl text-muted hover:text-primary hover:transition-all duration-500"
+						iconStyles="text-2xl text-muted dark:text-muted-foreground hover:text-primary hover:transition-all duration-500"
 					/>
 					{pathname !== "/" && <LocaleSwitcher />}
 				</div>
