@@ -63,9 +63,11 @@ const ServiceListItem = ({
 							className="absolute bottom-0 left-0 w-full h-px bg-border/40 group-hover:bg-primary/50 transition-colors duration-300"
 						/>
 						<div className="flex w-full justify-between items-start">
-							<span className="text-4xl font-extrabold text-muted-foreground/20 transition-colors duration-300 group-hover:text-primary/40 select-none font-mono">
-								{(index + 1).toString().padStart(2, "0")}
-							</span>
+							<span
+								aria-hidden="true"
+								data-numeral={(index + 1).toString().padStart(2, "0")}
+								className="text-4xl font-extrabold text-muted-foreground/20 transition-colors duration-300 group-hover:text-primary/40 select-none font-mono before:content-[attr(data-numeral)]"
+							/>
 							<span className="text-primary transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
 								{service.icon}
 							</span>

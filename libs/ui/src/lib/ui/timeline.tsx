@@ -131,8 +131,10 @@ export const TimelineDetails = ({
 		</span>
 		{secondary && (
 			<>
-				<span className="hidden sm:inline text-border">•</span>
-				<span className="text-muted-foreground/70">{secondary}</span>
+				<span aria-hidden="true" className="hidden sm:inline text-muted-foreground">
+					•
+				</span>
+				<span className="text-muted-foreground">{secondary}</span>
 			</>
 		)}
 	</div>

@@ -13,9 +13,12 @@
 
 	--color-destructive: var(--destructive);
 	--color-destructive-foreground: var(--destructive-foreground);
+	--color-destructive-text: var(--destructive-text);
 
 	--color-success: var(--success);
 	--color-success-foreground: var(--success-foreground);
+
+	--color-input-bg: var(--input-bg);
 
 	--color-muted: var(--muted);
 	--color-muted-foreground: var(--muted-foreground);
@@ -72,20 +75,22 @@
 	--card-foreground: #0e1111;
 	--popover: #f5f5f5;
 	--popover-foreground: #0e1111;
-	--primary: #00c6bd;
-	--primary-foreground: #c1fcf6;
+	--primary: #007a74;
+	--primary-foreground: #ffffff;
 	--secondary: #f97316;
-	--secondary-foreground: #ffffff;
+	--secondary-foreground: #0f172a;
 	--muted: #f1f5f9;
-	--muted-foreground: #64748b;
+	--muted-foreground: #5b6b7f;
 	--accent: #f1f5f9;
 	--accent-foreground: #0f172a;
-	--destructive: #ef4444;
+	--destructive: #b91c1c;
 	--destructive-foreground: #f8fafc;
-	--success: #22c55e;
+	--destructive-text: #b91c1c;
+	--success: #15803d;
 	--success-foreground: #f0fdf4;
 	--border: #e2e8f0;
-	--input: #44444442;
+	--input: #6b7a8d;
+	--input-bg: #ffffff;
 	--ring: var(--primary);
 	--radius: 0.5rem;
 	--chart-1: #e74c3c;
@@ -105,16 +110,19 @@
 	--primary: #00c6bd;
 	--primary-foreground: #0f172a;
 	--secondary: #f97316;
-	--secondary-foreground: #ffffff;
+	--secondary-foreground: #0f172a;
 	--muted: #1e293b;
 	--muted-foreground: #94a3b8;
 	--accent: #1e293b;
 	--accent-foreground: #f8fafc;
 	--destructive: #7f1d1d;
 	--destructive-foreground: #f8fafc;
-	--success: #16a34a;
+	--destructive-text: #fca5a5;
+	--success: #15803d;
 	--success-foreground: #f0fdf4;
-	--border: #1e293b;
+	--border: #334155;
+	--input: #64748b;
+	--input-bg: #1e293b;
 	--ring: var(--primary);
 	/* --ring: #cbd5e1; Duplicate in original, keeping primarily defined one or last one win? v4 variable resolution. */
 	--chart-1: #3366cc;

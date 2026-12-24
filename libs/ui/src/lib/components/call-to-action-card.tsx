@@ -13,15 +13,13 @@ export const CallToActionCard = ({
 	action,
 }: CallToActionCardProps) => {
 	return (
-		<Card className="bg-gradient-to-r from-primary-foreground dark:from-primary dark:to-primary-foreground to-slate-200 border-0">
+		<Card className="bg-gradient-to-r from-primary-foreground to-slate-200 border-0 dark:border-l-4 dark:border-l-primary dark:from-[#0b3b3a] dark:to-[#0f172a]">
 			<CardContent className="p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-8">
 				<div className="space-y-4 text-center md:text-left">
 					<h2 className="text-2xl md:text-3xl font-bold tracking-tight">
 						{title}
 					</h2>
-					<p className="text-muted-foreground dark:text-foreground">
-						{description}
-					</p>
+					<p className="text-foreground/80">{description}</p>
 				</div>
 				{action}
 			</CardContent>
