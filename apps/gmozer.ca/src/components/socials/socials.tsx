@@ -26,7 +26,7 @@ export const Socials = ({
 
 	if (as === "nav") {
 		return (
-			<nav className={cn(containerStyles)}>
+			<nav aria-label="Social links" className={cn(containerStyles)}>
 				<SocialLinks
 					items={SOCIALS}
 					isMobile={isMobile}

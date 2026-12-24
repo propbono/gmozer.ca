@@ -4,7 +4,8 @@
 		"mobileMenu": {
 			"title": "Menu",
 			"description": "Select a page to navigate to",
-			"open": "Open navigation"
+			"open": "Open navigation",
+			"close": "Close"
 		},
 		"themeSwitch": {
 			"toggle": "Toggle theme"
@@ -765,6 +766,9 @@
 			"en": "English",
 			"pl": "Polish"
 		}
+	},
+	"a11y": {
+		"skipToContent": "Skip to content"
 	},
 	"error": {
 		"title": "Something went wrong!",

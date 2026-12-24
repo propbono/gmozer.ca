@@ -69,7 +69,7 @@ export default async function Skills() {
 						className="border-none shadow-none bg-transparent"
 					>
 						<CardHeader className="px-0 pt-0">
-							<CardTitle className="text-2xl font-bold">
+							<CardTitle as="h2" className="text-2xl font-bold">
 								{t(categoryKeys[category.id])}
 							</CardTitle>
 						</CardHeader>
@@ -86,7 +86,10 @@ export default async function Skills() {
 												asChild
 											>
 												<Link href={skill.link} target="_blank">
-													<div className="text-5xl group-hover:scale-110 group-hover:text-primary transition-all duration-300">
+													<div
+														aria-hidden="true"
+														className="text-5xl group-hover:scale-110 group-hover:text-primary transition-all duration-300"
+													>
 														{skill.icon}
 													</div>
 													<span className="font-medium text-sm text-muted-foreground group-hover:text-foreground transition-colors">

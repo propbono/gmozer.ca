@@ -30,12 +30,15 @@ export const SocialLinks = ({
 						<a
 							key={item.name}
 							href={item.url}
-							className={cn(iconClassName)}
+							className={cn(
+								"inline-flex items-center justify-center p-2",
+								iconClassName,
+							)}
 							target="_blank"
 							rel="noreferrer"
 							onClick={() => handleClick(item)}
 						>
-							<Icon className="size-4" />
+							<Icon className="size-4" aria-hidden="true" />
 							<span className="sr-only">{item.name}</span>
 						</a>
 					);
@@ -53,12 +56,15 @@ export const SocialLinks = ({
 						<TooltipTrigger asChild>
 							<a
 								href={item.url}
-								className={cn(iconClassName)}
+								className={cn(
+									"inline-flex items-center justify-center p-2",
+									iconClassName,
+								)}
 								target="_blank"
 								rel="noreferrer"
 								onClick={() => handleClick(item)}
 							>
-								<Icon className="size-4" />
+								<Icon className="size-4" aria-hidden="true" />
 								<span className="sr-only">{item.name}</span>
 							</a>
 						</TooltipTrigger>

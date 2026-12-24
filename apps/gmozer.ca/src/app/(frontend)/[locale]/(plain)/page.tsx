@@ -96,14 +96,20 @@ export default async function Home() {
 	];
 
 	return (
-		<main className="flex flex-col min-h-screen justify-around gap-8 py-6 md:pt-24">
+		<main
+			id="main"
+			className="flex flex-col min-h-screen justify-around gap-8 py-6 md:pt-24"
+		>
 			<section
 				className="container flex flex-col md:flex-row items-center md:justify-between gap-8"
 				aria-labelledby="hero-heading"
 			>
 				<div className="max-w-2xl order-2 md:order-none">
 					<p className="text-xl mb-2 2xl:mb-4">{t("hero.position")}</p>
-					<h1 className="w-full mb-4 2xl:mb-6 font-logo text-4xl md:text-5xl font-bold leading-relaxed md:leading-snug text-foreground">
+					<h1
+						id="hero-heading"
+						className="w-full mb-4 2xl:mb-6 font-logo text-4xl md:text-5xl font-bold leading-relaxed md:leading-snug text-foreground"
+					>
 						{t.rich("hero.title", {
 							span: (chunks) => <span className="text-primary">{chunks}</span>,
 						})}
@@ -120,10 +126,7 @@ export default async function Home() {
 					</div>
 				</div>
 				<aside className="order-1 md:order-none mb-6 md:mb-0">
-					<AnimatedHero
-						imageSrc="/images/Raccoon_1-min.png"
-						imageAlt="Raccoon"
-					/>
+					<AnimatedHero imageSrc="/images/Raccoon_1-min.png" imageAlt="" />
 				</aside>
 			</section>
 

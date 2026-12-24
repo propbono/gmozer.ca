@@ -17,6 +17,18 @@ vi.mock("@/i18n/navigation", () => ({
 }));
 
 describe("Socials", () => {
+	it("renders a named social links landmark", () => {
+		render(
+			<TooltipProvider>
+				<Socials />
+			</TooltipProvider>,
+		);
+
+		expect(
+			screen.getByRole("navigation", { name: /social links/i }),
+		).toBeInTheDocument();
+	});
+
 	it("captures click_social_link event with correct typed properties", () => {
 		render(
 			<TooltipProvider>

@@ -50,13 +50,18 @@ export function ContactForm() {
 	};
 
 	return (
-		<form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-6">
+		<form
+			id="contact-form"
+			onSubmit={handleSubmit(onSubmit)}
+			className="flex flex-col gap-6"
+		>
 			<Input
 				type="text"
 				{...register("website")}
 				className="hidden"
 				tabIndex={-1}
 				autoComplete="off"
+				aria-hidden="true"
 			/>
 			<div>
 				<Label htmlFor="fullname">{t("fields.fullName.label")}</Label>
@@ -64,11 +69,18 @@ export function ContactForm() {
 					{...register("fullname")}
 					id="fullname"
 					aria-label={t("fields.fullName.ariaLabel")}
+					aria-invalid={!!errors.fullname}
+					aria-describedby={errors.fullname ? "fullname-error" : undefined}
+					aria-required="true"
 					placeholder={t("fields.fullName.placeholder")}
 				/>
 				<div className="h-5">
 					{errors.fullname && (
-						<p className="text-sm text-destructive-text">
+						<p
+							id="fullname-error"
+							role="alert"
+							className="text-sm text-destructive-text"
+						>
 							{t("fields.fullName.error")}
 						</p>
 					)}
@@ -80,11 +92,18 @@ export function ContactForm() {
 					{...register("email")}
 					id="email"
 					aria-label={t("fields.email.ariaLabel")}
+					aria-invalid={!!errors.email}
+					aria-describedby={errors.email ? "email-error" : undefined}
+					aria-required="true"
 					placeholder={t("fields.email.placeholder")}
 				/>
 				<div className="h-5">
 					{errors.email && (
-						<p className="text-sm text-destructive-text">
+						<p
+							id="email-error"
+							role="alert"
+							className="text-sm text-destructive-text"
+						>
 							{t("fields.email.error")}
 						</p>
 					)}
@@ -96,11 +115,18 @@ export function ContactForm() {
 					{...register("message")}
 					id="message"
 					aria-label={t("fields.message.ariaLabel")}
+					aria-invalid={!!errors.message}
+					aria-describedby={errors.message ? "message-error" : undefined}
+					aria-required="true"
 					placeholder={t("fields.message.placeholder")}
 				/>
 				<div className="h-5">
 					{errors.message && (
-						<p className="text-sm text-destructive-text">
+						<p
+							id="message-error"
+							role="alert"
+							className="text-sm text-destructive-text"
+						>
 							{t("fields.message.error")}
 						</p>
 					)}

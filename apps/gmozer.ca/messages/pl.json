@@ -4,7 +4,8 @@
 		"mobileMenu": {
 			"title": "Menu",
 			"description": "Wybierz stronę do nawigacji",
-			"open": "Otwórz nawigację"
+			"open": "Otwórz nawigację",
+			"close": "Zamknij"
 		},
 		"themeSwitch": {
 			"toggle": "Przełącz motyw"
@@ -765,6 +766,9 @@
 			"en": "Angielski",
 			"pl": "Polski"
 		}
+	},
+	"a11y": {
+		"skipToContent": "Przejdź do treści"
 	},
 	"error": {
 		"title": "Coś poszło nie tak!",

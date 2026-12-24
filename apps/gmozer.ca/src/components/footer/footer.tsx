@@ -13,7 +13,7 @@ export const Footer = () => {
 		<footer className="bg-foreground dark:bg-card py-8">
 			<div className="font-medium container flex flex-col items-center justify-between gap-4  md:flex-row">
 				<span className="flex items-center align-middle text-muted dark:text-muted-foreground gap-2">
-					<RiCopyrightLine />{" "}
+					<RiCopyrightLine aria-hidden="true" />{" "}
 					{t("copyright", { year: new Date().getFullYear() })}
 				</span>
 				<div className="flex items-center gap-8">
