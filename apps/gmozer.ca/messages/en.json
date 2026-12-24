@@ -518,7 +518,7 @@
 				"title": "Gemprint",
 				"date": "2026-12-24",
 				"category": "Full stack",
-				"description": "Full e-commerce print shop for Gemprint — live product catalogue with SinaLite-backed instant pricing, configurable print products, artwork upload, cart and checkout with Stripe and Interac e-Transfer payments, customer accounts with order history and invoices, Wave invoicing, and an operator order-management dashboard built on Payload CMS.",
+				"description": "Full e-commerce print shop for Gemprint — live product catalogue with instant pricing, configurable print products, artwork upload, cart and checkout with Stripe and Interac e-Transfer payments, customer accounts with order history and invoices, Wave invoicing, and an operator order-management dashboard built on Payload CMS.",
 				"liveLink": "https://gemprint.ca/",
 				"githubLink": "https://github.com/propbono/gemprint.ca",
 				"stack": [

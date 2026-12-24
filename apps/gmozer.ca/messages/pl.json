@@ -518,7 +518,7 @@
 				"title": "Gemprint",
 				"date": "2026-12-24",
 				"category": "Full stack",
-				"description": "Pełnoprawny sklep internetowy Gemprint — katalog produktów z natychmiastową wyceną (na bazie SinaLite), konfigurowalne produkty poligraficzne, przesyłanie plików z projektem, koszyk i płatności przez Stripe oraz Interac e-Transfer, konta klientów z historią zamówień i fakturami, fakturowanie w Wave oraz panel zarządzania zamówieniami dla operatorów zbudowany na Payload CMS.",
+				"description": "Pełnoprawny sklep internetowy Gemprint — katalog produktów z natychmiastową wyceną, konfigurowalne produkty poligraficzne, przesyłanie plików z projektem, koszyk i płatności przez Stripe oraz Interac e-Transfer, konta klientów z historią zamówień i fakturami, fakturowanie w Wave oraz panel zarządzania zamówieniami dla operatorów zbudowany na Payload CMS.",
 				"liveLink": "https://gemprint.ca/",
 				"githubLink": "https://github.com/propbono/gemprint.ca",
 				"stack": [
