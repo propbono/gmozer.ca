@@ -21,6 +21,7 @@ export default async function FooterLayout({
 			<Header />
 			<main
 				id="main"
+				tabIndex={-1}
 				className="flex flex-grow flex-col min-h-full gap-8 py-6 md:pt-32"
 			>
 				{children}

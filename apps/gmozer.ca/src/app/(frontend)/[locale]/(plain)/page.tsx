@@ -98,6 +98,7 @@ export default async function Home() {
 	return (
 		<main
 			id="main"
+			tabIndex={-1}
 			className="flex flex-col min-h-screen justify-around gap-8 py-6 md:pt-24"
 		>
 			<section
