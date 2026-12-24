@@ -62,6 +62,13 @@ describe("ContactForm", () => {
 	it("displays validation errors for empty fields", async () => {
 		renderWithTranslations(<ContactForm />);
 
+		const fullNameInput = screen.getByRole("textbox", { name: /full name/i });
+		const emailInput = screen.getByRole("textbox", { name: /email/i });
+		const messageInput = screen.getByRole("textbox", { name: "Message" });
+
+		expect(fullNameInput).toHaveAttribute("aria-invalid", "false");
+		expect(fullNameInput).not.toHaveAttribute("aria-describedby");
+
 		fireEvent.click(screen.getByRole("button", { name: /send message/i }));
 
 		await waitFor(() => {
@@ -73,6 +80,30 @@ describe("ContactForm", () => {
 				screen.getByText(/message must be at least 10 characters/i),
 			).toBeInTheDocument();
 		});
+
+		expect(fullNameInput).toHaveAttribute("aria-invalid", "true");
+		expect(fullNameInput).toHaveAttribute("aria-describedby", "fullname-error");
+		expect(document.getElementById("fullname-error")).toHaveTextContent(
+			/name must be at least 2 characters/i,
+		);
+		expect(document.getElementById("fullname-error")).toHaveAttribute(
+			"role",
+			"alert",
+		);
+
+		expect(emailInput).toHaveAttribute("aria-invalid", "true");
+		expect(emailInput).toHaveAttribute("aria-describedby", "email-error");
+		expect(document.getElementById("email-error")).toHaveAttribute(
+			"role",
+			"alert",
+		);
+
+		expect(messageInput).toHaveAttribute("aria-invalid", "true");
+		expect(messageInput).toHaveAttribute("aria-describedby", "message-error");
+		expect(document.getElementById("message-error")).toHaveAttribute(
+			"role",
+			"alert",
+		);
 	});
 
 	it("submits form with valid data", async () => {

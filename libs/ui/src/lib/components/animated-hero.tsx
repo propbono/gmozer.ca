@@ -1,6 +1,6 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import Image from "next/image";
 
 export type AnimatedHeroProps = {
@@ -9,6 +9,8 @@ export type AnimatedHeroProps = {
 };
 
 export const AnimatedHero = ({ imageSrc, imageAlt }: AnimatedHeroProps) => {
+	const prefersReducedMotion = useReducedMotion();
+
 	return (
 		<div className="w-full h-full relative">
 			<motion.div
@@ -38,12 +40,13 @@ export const AnimatedHero = ({ imageSrc, imageAlt }: AnimatedHeroProps) => {
 				</motion.div>
 
 				<motion.svg
+					aria-hidden="true"
+					focusable="false"
 					className="w-[302px] h-[302px] md:w-[402px] md:h-[402px] 2xl:w-[502px] 2xl:h-[502px]"
 					fill="transparent"
 					viewBox="0 0 504 504"
 					xmlns="http://www.w3.org/2000/svg"
 				>
-					<title className="sr-only">Hero svg</title>
 					<motion.circle
 						cx="253"
 						cy="253"
@@ -53,15 +56,27 @@ export const AnimatedHero = ({ imageSrc, imageAlt }: AnimatedHeroProps) => {
 						strokeLinecap="round"
 						strokeLinejoin="round"
 						initial={{ strokeDasharray: "24 10 0 0" }}
-						animate={{
-							strokeDasharray: ["15 128 25 25", "16 25 92 72", "4 250 22 22"],
-							rotate: [120, 360],
-						}}
-						transition={{
-							duration: 20,
-							repeat: Number.POSITIVE_INFINITY,
-							repeatType: "reverse",
-						}}
+						animate={
+							prefersReducedMotion
+								? undefined
+								: {
+										strokeDasharray: [
+											"15 128 25 25",
+											"16 25 92 72",
+											"4 250 22 22",
+										],
+										rotate: [120, 360],
+									}
+						}
+						transition={
+							prefersReducedMotion
+								? undefined
+								: {
+										duration: 20,
+										repeat: Number.POSITIVE_INFINITY,
+										repeatType: "reverse",
+									}
+						}
 					/>
 				</motion.svg>
 			</motion.div>

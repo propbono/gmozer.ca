@@ -38,7 +38,7 @@ export const LocaleSwitcher = () => {
 			onValueChange={(value: string) => onSelectChange(value as Locale)}
 			defaultValue={locale}
 		>
-			<SelectTrigger className="w-fit">
+			<SelectTrigger className="w-fit" aria-label={t("label")}>
 				<SelectValue placeholder={t("label")} />
 			</SelectTrigger>
 			<SelectContent>

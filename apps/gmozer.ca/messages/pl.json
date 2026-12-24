@@ -4,7 +4,8 @@
 		"mobileMenu": {
 			"title": "Menu",
 			"description": "Wybierz stronę do nawigacji",
-			"open": "Otwórz nawigację"
+			"open": "Otwórz nawigację",
+			"close": "Zamknij"
 		},
 		"themeSwitch": {
 			"toggle": "Przełącz motyw"
@@ -627,6 +628,7 @@
 		"title": "Porozmawiajmy <span>o wszystkim</span>!",
 		"cta": "Nie lubisz formularzy? Wyślij mi emaila <a>propbono@gmail.com</a>",
 		"form": {
+			"srTitle": "Formularz kontaktowy",
 			"error": {
 				"title": "Houston, mamy problem...",
 				"message": "Wystąpiły problemy z wysłaniem wiadomości. Spróbuj ponownie później."
@@ -765,6 +767,9 @@
 			"en": "Angielski",
 			"pl": "Polski"
 		}
+	},
+	"a11y": {
+		"skipToContent": "Przejdź do treści"
 	},
 	"error": {
 		"title": "Coś poszło nie tak!",

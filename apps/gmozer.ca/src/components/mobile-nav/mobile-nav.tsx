@@ -31,12 +31,12 @@ export const MobileNav = ({
 				</Button>
 			</SheetTrigger>
 
-			<SheetContent side="right">
+			<SheetContent side="right" closeLabel={t("close")}>
 				<SheetTitle className="sr-only">{t("title")}</SheetTitle>
 				<SheetDescription className="sr-only">
 					{t("description")}
 				</SheetDescription>
-				<nav className="flex flex-col items-center gap-6">
+				<nav aria-label="Primary" className="flex flex-col items-center gap-6">
 					{items.map((item) => {
 						const isActive =
 							pathname === item.href ||
@@ -46,6 +46,7 @@ export const MobileNav = ({
 							<SheetClose asChild key={item.name}>
 								<Link
 									href={item.href}
+									aria-current={isActive ? "page" : undefined}
 									className={cn(
 										"text-foreground hover:text-primary py-2 font-bold text-lg capitalize",
 										isActive && "text-primary border-b-2 border-primary",

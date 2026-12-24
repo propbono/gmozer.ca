@@ -11,7 +11,7 @@ export const DesktopNav = ({
 	pathname: string;
 }) => {
 	return (
-		<nav className="flex items-center gap-6">
+		<nav aria-label="Primary" className="flex items-center gap-6">
 			{items.map((item, index) => {
 				const isActive =
 					pathname === item.href ||
@@ -24,7 +24,12 @@ export const DesktopNav = ({
 							asChild
 							variant={isActive ? "default" : "outline"}
 						>
-							<Link href={item.href}>{item.name}</Link>
+							<Link
+								href={item.href}
+								aria-current={isActive ? "page" : undefined}
+							>
+								{item.name}
+							</Link>
 						</Button>
 					);
 				}

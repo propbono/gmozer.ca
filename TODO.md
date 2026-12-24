@@ -20,7 +20,7 @@ _These are your "big rock" items. Getting the monorepo and architecture settled 
 
     - [ ] **Phase 3: Domain Separation (Clean Architecture)**
         - [ ] **Concept:** The `app` directory becomes a "shell" that imports features.
-        - [ ] **Domain: Portfolio:** Create `libs/portfolio` (feature & data-access). Move `ProjectShowcase`, `ProjectCard` here.
+        - [ ] **Domain: Portfolio:** Create `libs/portfolio` (feature & data-access). Move `ProjectShowcase` here.
         - [ ] **Domain: Marketing:** Create `libs/marketing` (feature). Move `Hero`, `ContactForm`, `About` components here.
         - [ ] **Domain: Blog:** (Future) Create `libs/blog` for PayloadCMS integration.
 
