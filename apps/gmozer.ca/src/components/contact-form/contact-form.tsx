@@ -50,10 +50,7 @@ export function ContactForm() {
 	};
 
 	return (
-		<form
-			onSubmit={handleSubmit(onSubmit)}
-			className="flex flex-col gap-6"
-		>
+		<form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-6">
 			<Input
 				type="text"
 				{...register("website")}
