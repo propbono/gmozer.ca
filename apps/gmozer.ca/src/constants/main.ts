@@ -5,6 +5,11 @@ export const RESUME_LINKS = {
 	pl: "/resume/Grzegorz_Mozer_Resume_PL.pdf",
 };
 
+/**
+ * Fallback order for projects. The showcase sorts by each project's editable
+ * `date` field (newest first); projects with a missing/invalid date keep this
+ * relative order and appear last.
+ */
 export const PROJECT_KEYS = [
 	"project1",
 	"project2",

@@ -480,6 +480,7 @@
 		"projects": {
 			"project1": {
 				"title": "Archdrill",
+				"date": "2026-11-15T12:00:00Z",
 				"category": "Full stack",
 				"description": "Trener rozmów o projektowaniu systemów wspierany przez AI. Wklej opis stanowiska, a otrzymasz dopasowane wyzwanie z zakresu projektowania systemów z adaptacyjną oceną odpowiedzi.",
 				"liveLink": "https://archdrill.com",
@@ -498,6 +499,7 @@
 			},
 			"project2": {
 				"title": "Farah Freight Group",
+				"date": "2026-09-10T12:00:00Z",
 				"category": "Frontend",
 				"description": "Strona firmowa Farah Freight Group. Aplikacja jednostronicowa stworzona z użyciem NextJS i Nodemailer do wysyłania emaili.",
 				"liveLink": "https://prod-farahfg.vercel.app/",
@@ -514,22 +516,29 @@
 			},
 			"project3": {
 				"title": "Gemprint",
+				"date": "2026-12-24T12:00:00Z",
 				"category": "Full stack",
-				"description": "Strona firmowa Gemprint. Aplikacja jednostronicowa stworzona z użyciem NextJS i NextAuth. Obecnie w trakcie dodawania panelu do zarządzania zamówieniami druku.",
+				"description": "Pełnoprawny sklep internetowy Gemprint — katalog produktów z natychmiastową wyceną, konfigurowalne produkty poligraficzne, przesyłanie plików z projektem, koszyk i płatności przez Stripe oraz Interac e-Transfer, konta klientów z historią zamówień i fakturami, fakturowanie w Wave oraz panel zarządzania zamówieniami dla operatorów zbudowany na Payload CMS.",
 				"liveLink": "https://gemprint.ca/",
 				"githubLink": "https://github.com/propbono/gemprint.ca",
 				"stack": [
 					"Next.js",
+					"Payload CMS",
+					"PostgreSQL",
 					"TypeScript",
 					"Tailwind CSS",
-					"Prisma",
-					"Vercel",
-					"Resend"
+					"Stripe",
+					"Interac e-Transfer",
+					"Wave",
+					"Resend",
+					"Cloudflare R2",
+					"Vercel"
 				],
 				"image": "/work/gemprint.avif"
 			},
 			"project4": {
 				"title": "Gabeyre Global Inc",
+				"date": "2026-07-05T12:00:00Z",
 				"category": "Full stack",
 				"description": "Strona firmowa Gabeyre Global Inc, firmy logistycznej i transportowej. Zbudowana z użyciem TanStack Start.",
 				"liveLink": "https://gabeyreglobal.com/",
@@ -539,6 +548,7 @@
 			},
 			"project5": {
 				"title": "Wizzcode Music App",
+				"date": "2026-04-20T12:00:00Z",
 				"category": "Frontend",
 				"description": "Przykładowa aplikacja muzyczna do testowania hooków React Query i pisania testów w Vitest. Komunikuje się z API Itunes i pobiera albumy używając React Query.",
 				"liveLink": "https://wizcode-music.vercel.app/",
@@ -548,6 +558,7 @@
 			},
 			"project6": {
 				"title": "Images with AI",
+				"date": "2026-02-10T12:00:00Z",
 				"category": "Full stack",
 				"description": "Aplikacja do generowania obrazów AI. Twórz i zarządzaj obrazami generowanymi przez sztuczną inteligencję z nowoczesnym interfejsem.",
 				"liveLink": "https://puffythoughts.vercel.app/",
@@ -557,6 +568,7 @@
 			},
 			"project7": {
 				"title": "Vault Onboarding",
+				"date": "2025-11-15T12:00:00Z",
 				"category": "Frontend",
 				"description": "Samodzielny proces wdrażania do Vault, bezpiecznej platformy do przechowywania danych cyfrowych.",
 				"liveLink": "https://vault-onboarding-self.vercel.app/",
@@ -566,6 +578,7 @@
 			},
 			"project8": {
 				"title": "Grzegorz Mozer / Propbono (Nowy)",
+				"date": "2025-08-20T12:00:00Z",
 				"category": "Full stack",
 				"description": "Portfolio Propbono prezentujące niektóre z realizowanych projektów.",
 				"liveLink": "https://gmozer.ca/",
@@ -581,6 +594,7 @@
 			},
 			"project9": {
 				"title": "PSL Group Quiz",
+				"date": "2025-05-10T12:00:00Z",
 				"category": "Frontend",
 				"description": "Interaktywna aplikacja quizowa do testowania wiedzy z HTML i CSS. Zbudowana w React.",
 				"liveLink": "https://psl-quiz.vercel.app/",
@@ -590,6 +604,7 @@
 			},
 			"project10": {
 				"title": "Propbono (Grzegorz Mozer - Stary)",
+				"date": "2025-02-01T12:00:00Z",
 				"category": "Frontend",
 				"description": "Portfolio Propbono prezentujące niektóre z realizowanych projektów. Napisane w RemixJS.",
 				"liveLink": "https://gmozerca-old.vercel.app/",
@@ -599,6 +614,7 @@
 			},
 			"project11": {
 				"title": "Filtr Sekwencji Liczb Pierwszych",
+				"date": "2024-10-15T12:00:00Z",
 				"category": "Algorytm",
 				"description": "Wyzwanie algorytmiczne: filtrowanie sekwencji poprzez usuwanie elementów, które pojawiają się liczbę pierwszą razy w sekwencji referencyjnej. Implementacja w TypeScript z czystą, czytelną logiką algorytmiczną.",
 				"githubLink": "https://github.com/propbono/swm-interview-2024",

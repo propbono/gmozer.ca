@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { PROJECT_KEYS } from "@/constants/main";
+import { sortProjectsByDateDesc } from "@/lib/projects";
 import en from "../messages/en.json";
 import pl from "../messages/pl.json";
 
@@ -135,5 +136,92 @@ describe("PROJECT_KEYS constant", () => {
 		for (const key of PROJECT_KEYS) {
 			expect(localeKeys).toContain(key);
 		}
+	});
+});
+
+describe("Gemprint project update", () => {
+	const enGemprint = en.work.projects.project3;
+	const plGemprint = pl.work.projects.project3;
+
+	it("describes the current e-commerce print shop, not the old company site", () => {
+		expect(enGemprint.description).not.toMatch(/NextAuth|adding Dashboard/i);
+		expect(enGemprint.description).toMatch(/e-commerce/i);
+		expect(enGemprint.description).toMatch(/order-management/i);
+		expect(plGemprint.description).not.toMatch(
+			/NextAuth|panel do zarządzania/i,
+		);
+		expect(plGemprint.description).toMatch(/sklep internetowy/i);
+	});
+
+	it("lists the real Gemprint stack in both locales", () => {
+		for (const project of [enGemprint, plGemprint]) {
+			expect(project.stack).toEqual(
+				expect.arrayContaining([
+					"Next.js",
+					"Payload CMS",
+					"PostgreSQL",
+					"TypeScript",
+					"Stripe",
+					"Interac e-Transfer",
+					"Wave",
+				]),
+			);
+			expect(project.stack).not.toContain("Prisma");
+		}
+	});
+});
+
+describe("Date-based project ordering", () => {
+	const isoDateTime = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/;
+
+	it("every project has the same valid ISO datetime in both locales", () => {
+		for (const key of PROJECT_KEYS) {
+			const enProject = en.work.projects[key] as { date?: string };
+			const plProject = pl.work.projects[key] as { date?: string };
+
+			expect(enProject.date, `${key} en date`).toMatch(isoDateTime);
+			expect(plProject.date, `${key} pl date`).toBe(enProject.date);
+			expect(Number.isNaN(Date.parse(enProject.date ?? ""))).toBe(false);
+		}
+	});
+
+	it("orders same-day projects by time", () => {
+		const sorted = sortProjectsByDateDesc([
+			{ title: "Morning", date: "2026-12-24T08:00:00Z" },
+			{ title: "Evening", date: "2026-12-24T20:00:00Z" },
+			{ title: "Noon", date: "2026-12-24T12:00:00Z" },
+		]);
+
+		expect(sorted.map((project) => project.title)).toEqual([
+			"Evening",
+			"Noon",
+			"Morning",
+		]);
+	});
+
+	it("sorts Gemprint first in both locales", () => {
+		for (const messages of [en, pl]) {
+			const sorted = sortProjectsByDateDesc(
+				PROJECT_KEYS.map((key) => ({
+					key,
+					...messages.work.projects[key],
+				})),
+			);
+
+			expect(sorted[0]?.key).toBe("project3");
+			expect(sorted[0]?.title).toBe("Gemprint");
+		}
+	});
+
+	it("renders the same project order for both locales", () => {
+		const orderFor = (messages: typeof en | typeof pl) =>
+			sortProjectsByDateDesc(
+				PROJECT_KEYS.map((key) => ({
+					key,
+					...messages.work.projects[key],
+				})),
+			).map((project) => project.key);
+
+		expect(orderFor(en)).toEqual(orderFor(pl));
 	});
 });

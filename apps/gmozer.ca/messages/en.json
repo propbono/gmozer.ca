@@ -480,6 +480,7 @@
 		"projects": {
 			"project1": {
 				"title": "Archdrill",
+				"date": "2026-11-15T12:00:00Z",
 				"category": "Full stack",
 				"description": "AI system-design interview coach. Paste a job description and get a tailored system-design challenge with adaptive follow-up evaluation.",
 				"liveLink": "https://archdrill.com",
@@ -498,6 +499,7 @@
 			},
 			"project2": {
 				"title": "Farah Freight Group",
+				"date": "2026-09-10T12:00:00Z",
 				"category": "Frontend",
 				"description": "Company website for Farah Freight Group. Single Page Application created using NextJS and Nodemailer for sending emails.",
 				"liveLink": "https://prod-farahfg.vercel.app/",
@@ -514,22 +516,29 @@
 			},
 			"project3": {
 				"title": "Gemprint",
+				"date": "2026-12-24T12:00:00Z",
 				"category": "Full stack",
-				"description": "Company website for Gemprint. Single Page Application created using NextJS and NextAuth. Currently working on adding Dashboard to manage print orders.",
+				"description": "Full e-commerce print shop for Gemprint — live product catalogue with instant pricing, configurable print products, artwork upload, cart and checkout with Stripe and Interac e-Transfer payments, customer accounts with order history and invoices, Wave invoicing, and an operator order-management dashboard built on Payload CMS.",
 				"liveLink": "https://gemprint.ca/",
 				"githubLink": "https://github.com/propbono/gemprint.ca",
 				"stack": [
 					"Next.js",
+					"Payload CMS",
+					"PostgreSQL",
 					"TypeScript",
 					"Tailwind CSS",
-					"Prisma",
-					"Vercel",
-					"Resend"
+					"Stripe",
+					"Interac e-Transfer",
+					"Wave",
+					"Resend",
+					"Cloudflare R2",
+					"Vercel"
 				],
 				"image": "/work/gemprint.avif"
 			},
 			"project4": {
 				"title": "Gabeyre Global Inc",
+				"date": "2026-07-05T12:00:00Z",
 				"category": "Full stack",
 				"description": "Corporate website for Gabeyre Global Inc, a logistics and freight company. Built with TanStack Start.",
 				"liveLink": "https://gabeyreglobal.com/",
@@ -539,6 +548,7 @@
 			},
 			"project5": {
 				"title": "Wizzcode Music App",
+				"date": "2026-04-20T12:00:00Z",
 				"category": "Frontend",
 				"description": "Sample music app to test React Query hooks and write some cool tests in Vitest. It communicates with Itunes API and pull some albums using React Query.",
 				"liveLink": "https://wizcode-music.vercel.app/",
@@ -548,6 +558,7 @@
 			},
 			"project6": {
 				"title": "Images with AI",
+				"date": "2026-02-10T12:00:00Z",
 				"category": "Full stack",
 				"description": "AI image generation app. Create and manage AI-generated images with a modern interface.",
 				"liveLink": "https://puffythoughts.vercel.app/",
@@ -557,6 +568,7 @@
 			},
 			"project7": {
 				"title": "Vault Onboarding",
+				"date": "2025-11-15T12:00:00Z",
 				"category": "Frontend",
 				"description": "Self-serve onboarding flow for Vault, a secure digital storage platform.",
 				"liveLink": "https://vault-onboarding-self.vercel.app/",
@@ -566,6 +578,7 @@
 			},
 			"project8": {
 				"title": "Greg Mozer / Propbono (New)",
+				"date": "2025-08-20T12:00:00Z",
 				"category": "Full stack",
 				"description": "Propbono portfolio website presenting some of the projects that I worked on.",
 				"liveLink": "https://gmozer.ca/",
@@ -581,6 +594,7 @@
 			},
 			"project9": {
 				"title": "PSL Group Quiz",
+				"date": "2025-05-10T12:00:00Z",
 				"category": "Frontend",
 				"description": "Interactive multiple-choice quiz app for testing HTML and CSS knowledge. Built with React.",
 				"liveLink": "https://psl-quiz.vercel.app/",
@@ -590,6 +604,7 @@
 			},
 			"project10": {
 				"title": "Propbono (Old)",
+				"date": "2025-02-01T12:00:00Z",
 				"category": "Frontend",
 				"description": "Propbono portfolio website presenting some of the projects that I worked on. Written in RemixJS.",
 				"liveLink": "https://gmozerca-old.vercel.app/",
@@ -599,6 +614,7 @@
 			},
 			"project11": {
 				"title": "Prime Sequence Filter",
+				"date": "2024-10-15T12:00:00Z",
 				"category": "Algorithm",
 				"description": "Algorithm challenge: filter a sequence by removing elements that appear a prime number of times in a reference sequence. TypeScript implementation with clean, readable algorithmic logic.",
 				"githubLink": "https://github.com/propbono/swm-interview-2024",

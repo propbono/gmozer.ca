@@ -75,6 +75,13 @@ Portfolio projects are defined in locale files under `apps/gmozer.ca/messages/`
 (en.json / pl.json) in the `work.projects` section. Screenshots live in
 `apps/gmozer.ca/public/work/`.
 
+Projects are ordered by their `date` field (ISO datetime such as
+`2026-12-24T12:00:00Z`, newest first), so editing a project's `date` moves it in
+the showcase; distinct times let same-day entries be ordered. A date-only
+value (`YYYY-MM-DD`) is still accepted as a fallback (midnight UTC). Keep dates
+identical in `en.json` and `pl.json`. Entries with a missing or invalid date
+fall back to their `PROJECT_KEYS` order at the end of the list.
+
 ## License
 
 All rights reserved.
